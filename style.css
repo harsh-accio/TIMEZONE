@@ -1,0 +1,66 @@
+body {
+    background-color: #000000;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+.result{
+    border: 1px solid rgb(248, 248, 248);
+  padding: 20px;
+  width: 95%; 
+  margin-top: 20px;
+  color: white;
+}
+.long-lat {
+    display: flex;
+  justify-content: flex-start;  /* keeps Lat and Long on opposite sides */
+  flex-wrap: wrap;                /* allows wrapping on smaller screens */
+  gap: 100px;                      /* small space between items */
+  width: 100%;
+  box-sizing: border-box;
+    
+}
+.heading{
+    margin-top: 40px;
+}
+.section2 {
+  background-color: #050505;
+  width: 66%;
+  max-width: 960px;
+  margin: 20px 20px;
+  padding: 10px;
+}
+
+ h1 {
+  color: #f1f1f1;
+  margin-bottom: 20px;
+  font-size: 40px;
+}
+
+.input {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  outline: none;
+  background-color: #000000;
+  border: 1px solid rgb(207, 205, 205);
+  color: #fff;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+
+#btn {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  width: 150px;
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
